@@ -1,0 +1,156 @@
+body {
+	background: radial-gradient(circle, rgba(255, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), radial-gradient(circle, rgba(0, 0, 0, 0.8), rgba(255, 0, 0, 0.8));
+	background-size: 150% 150%;
+	background-position: top left, bottom right;
+	color: white; /* Text color */
+	font-family: cursive;
+}
+
+.ticketimage {
+	float: left;
+	/* Optionally, you can add some margin to provide spacing between the image and other content */
+	margin-right: 1px; /* Adjust the value as needed */
+}
+
+
+
+/* Additional styling for text elements */
+h1, p {
+	text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Text shadow for better contrast */
+	text-align: center;
+}
+
+h3 {
+	text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+a.login-btn, a.register-btn {
+	display: inline-block;
+	padding: 10px 20px;
+	background-color: #4CAF50;
+	color: white;
+	text-decoration: none;
+	border-radius: 5px;
+	border: none;
+	cursor: pointer;
+	transition: background-color 0.3s;
+}
+
+a.abt-btn, a.feedback-btn {
+	display: inline-block;
+	padding: 10px 20px;
+	background-color: orange;
+	color: white;
+	text-decoration: none;
+	border: none;
+	border-radius: 5px;
+	transition: background-color 0.3s ease;
+}
+
+a.backtohome-btn {
+	background-color: #ff7f00; /* Orange color for the button */
+	color: white; /* Text color */
+	border: none; /* Removes border */
+	padding: 12px 24px; /* Padding for the button */
+	font-size: 16px; /* Font size */
+	border-radius: 8px; /* Rounded corners */
+	cursor: pointer; /* Cursor style */
+	box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+	text-decoration: none;
+	transition: background-color 0.3s ease;
+}
+
+.abt-btn:hover, .feedback-btn:hover, .backtohome-btn:hover {
+	background-color: green;
+}
+
+.login-btn:hover, .register-btn:hover {
+	background-color: #ff6a00;
+}
+
+.header {
+	background-color: #333;
+	color: white;
+	padding: 10px 0;
+	text-align: center;
+}
+
+.topcontainer {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 20px;
+
+}
+
+p.smaller{
+
+	font-size: 12px;
+	margin: 1px;
+
+}
+
+/* Style for text input */
+	input [type="text"] {
+	padding: 5px;
+	border: 2px solid #ccc;
+	border-radius: 5px;
+	font-size: 14px;
+	transition: border-color 0.3s ease;
+}
+
+	/* Style for text input when focused */
+	input[type="text"]:focus {
+		border-color: dodgerblue;
+		outline: none;
+	}
+
+	/* Style for placeholder text */
+	input[type="text"]::placeholder {
+		color: #999;
+	}
+
+/* Style for submit button */
+input[type="file"], button[type="submit"] {
+	padding: 5px 8px;
+	background-color: tomato;
+	border: none;
+	border-radius: 5px;
+	color: white;
+	font-size: 16px;
+	cursor: pointer;
+	transition: background-color 0.3s ease;
+}
+
+	/* Style for submit button on hover */
+	button[type="submit"]:hover {
+		background-color: royalblue;
+	}
+
+	input[type="file"]:hover {
+
+		background-color: royalblue;
+
+	}
+
+.container {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Adjust minimum width as needed */
+	gap: 10px; /* Adjust gap between images */
+}
+
+.box img {
+	width: 100%;
+	height: auto; /* Maintain aspect ratio */
+}
+
+.buybutton {
+	
+}
+
+.box:hover {
+	transform: scale(1.1); /* Scale up on hover */
+}
+
+
+

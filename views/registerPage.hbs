@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>AMC Lite</title>
+    <link rel="stylesheet" href="css/site.css" type="text/css" media="screen" title="no title" charset="utf-8">
+    <link rel="icon" type="image/x-icon" href="Icons/AMC.png" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" , initial-scale="1.0" />
+</head>
+
+<body>
+    <h1>Register</h1>
+    <hr />
+    <div>
+        
+    </div>
+
+    <hr />
+
+    <div>
+
+        <form action="register" method="POST">
+
+            <div>
+                <label for="username">Username:</label>
+                <input type="text" id="username" value="" placeholder="User0X" name="username" />
+            </div>
+
+            <div>
+                <label for="password">Password:</label>
+                <input type="text" id="password" value="" placeholder="Password" name="password" />
+            </div>
+
+            <div>
+                <label for="email">Email:</label>
+                <input type="text" id="email" value="" placeholder="Smth.someplace@someone.com" name="email" />
+            </div>
+
+            <button type="submit">Register!</button>
+
+        </form>
+        <br />
+        <div>
+            <a class="backtohome-btn" href="/">Back to Home Page</a>
+        </div>
+
+    </div>
+    {{#if error}}<p>{{error.message}}. Please try again</p>{{/if}}
+    <div>
+        {{#if user}}
+            <p>Current user is: {{user.username}} with email: {{user.email}}</p>
+            <p>If you register a new account you will be logged out of your current account!</p>
+        {{/if}}
+    </div>
+
+</body>
+
+</html>

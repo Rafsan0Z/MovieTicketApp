@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>AMC Lite</title>
+    <link rel="stylesheet" href="css/site.css" type="text/css" media="screen" title="no title" charset="utf-8">
+    <link rel="icon" type="image/x-icon" href="Icons/AMC.png" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" , initial-scale="1.0" />
+</head>
+
+<body>
+    <h1>Profile</h1>
+    <hr />
+    <div>
+
+    </div>
+
+    <hr />
+
+    <div>
+
+        <p>Currently logged in as {{user.username}} with email: {{user.email}}</p>
+        <p>Your Username: {{user.username}}</p>
+        <p>Your Email: {{user.email}}</p>
+        <p>Your Password: (We'll make it invisible soon)</p>
+        <p>Number of Movies you have tickets for: {{user.movieWatched}}</p>
+        {{#each user.movieList}}
+        <p>Movie: {{this.Movie}}, Seat: {{this.Seat}}, Date: {{displayTime this.Date}}</p>
+        {{/each}}
+        {{#if admin}}<p>You have an Admininstrator account!</p>{{/if}}
+        <div>
+            <button id="logout" class="backtohome-btn" href="/">Logout</button>
+        </div>
+
+    </div>
+    <br />
+    <div>
+        <a class="backtohome-btn" href="/">Back to Home Page</a>
+    </div>
+
+    <script src="js/logout.js"></script>
+</body>
+
+</html>

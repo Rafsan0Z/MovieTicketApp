@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>AMC Lite</title>
+    <link rel="stylesheet" href="css/site.css" type="text/css" media="screen" title="no title" charset="utf-8">
+    <link rel="icon" type="image/x-icon" href="Icons/AMC.png" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" , initial-scale="1.0" />
+</head>
+
+<body>
+    <div class="topcontainer">
+
+        {{#if user}}<a class="login-btn" href="/userinfo">Logged in as: {{user.username}}</a>{{else}}<a class="login-btn" href="/login">Login</a>{{/if}} <a class="abt-btn" href="/about">About</a> <h1>Buy Ticket</h1> <a class="feedback-btn" href="/feedback">Feedback</a> <a class="register-btn" href="/register">Register</a>
+
+    </div>
+    <hr />
+    <hr />
+    {{#if purchase}}
+    {{else}}
+    <div>
+        <img class="ticketimage" src="Images/{{movie.filename}}" />
+    </div>
+    {{/if}}
+
+    {{#if purchase}}
+    <p>You made a purchase!</p>
+    {{else}}
+    <p>{{movie.name}}</p>
+    <p>Duration: {{sort movie.duration}}</p>
+    <p>Release Date: {{getMonth movie.releaseDate}}</p>
+
+    {{#if user}}
+    <form action="tickets" method="POST">
+        <input type="hidden" name="name" value="{{movie.name}}" />
+        <p>
+            <label for="date">Pick a Date and Time:</label>
+            <input type="datetime-local" name="date" id="date" min="{{startDate movie.releaseDate}}" max="{{endDate movie.releaseDate}}" />
+        </p>
+        <p>
+            <label for="seat">Select Your Seat:</label>
+            <select name="seat" id="seat">
+                {{#each movie.seats}}
+                <option value="{{this}}">{{this}}</option>
+                {{/each}}
+            </select>
+        </p>
+        <p><button type="submit">Perchase</button></p>
+    </form>
+    {{else}}
+    <p>You must be logged in to purchase a ticket!</p>
+    {{/if}}
+    {{/if}}
+
+    {{#if user}}
+    <p><a class="backtohome-btn" href="/">Back to Home Page</a></p>
+    {{else}}
+    <p><a class="login-btn" href="/login">Login</a></p>
+    <p><a class="backtohome-btn" href="/">Back to Home Page</a></p>
+    {{/if}}
+</body>
+
+</html>
